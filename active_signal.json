@@ -8,7 +8,9 @@
         "tp3": 0.7452681773913078,
         "tp4": 0.722357569855077,
         "sl": 0.8369106075362307,
-        "last_pnl": 2.088452088452077,
-        "last_status": "ACTION_TAKEN"
+        "last_pnl": 6.142506142506135,
+        "last_status": "ACTION_TAKEN",
+        "tp1_hit": true,
+        "tp2_hit": true
     }
 ]
