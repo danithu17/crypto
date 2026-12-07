@@ -9,6 +9,7 @@
         "tp4": 0.9998890339902351,
         "sl": 1.0008652415024413,
         "last_pnl": -0.006995313140197517,
-        "last_status": "HOLD & WAIT"
+        "last_status": "HOLD & WAIT",
+        "tp1_hit": true
     }
 ]
