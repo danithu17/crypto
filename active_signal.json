@@ -8,7 +8,10 @@
         "tp3": 65.96380157148171,
         "tp4": 66.95173542864228,
         "sl": 62.01206614283943,
-        "last_pnl": -0.2380952380952358,
-        "last_status": "HOLD & WAIT"
+        "last_pnl": 5.666666666666656,
+        "last_status": "ACTION_TAKEN",
+        "tp1_hit": true,
+        "tp2_hit": true,
+        "tp3_hit": true
     }
 ]
