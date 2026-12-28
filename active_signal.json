@@ -10,6 +10,8 @@
         "sl": 3.8196763674597775e-06,
         "last_pnl": 1.34493670886076,
         "last_status": "ACTION_TAKEN",
-        "tp1_hit": true
+        "tp1_hit": true,
+        "tp2_hit": true,
+        "tp3_hit": true
     }
 ]
